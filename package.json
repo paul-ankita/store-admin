@@ -1,0 +1,15 @@
+{
+  "name": "playwright-store-admin-tests",
+  "version": "1.0.0",
+  "description": "End-to-end test suite for a store admin dashboard (catalogue, variants, filters, roles, responsive layout)",
+  "private": true,
+  "scripts": {
+    "test": "playwright test --project=store-admin",
+    "test:headed": "playwright test --project=store-admin --headed",
+    "test:report": "playwright show-report",
+    "auth:capture": "node tests/store-admin/_explore/capture-auth.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1"
+  }
+}
